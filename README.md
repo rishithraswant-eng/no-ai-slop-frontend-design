@@ -1,4 +1,4 @@
-# Vellumora Frontend Design
+# Vellumora
 
 Give your coding agent a short brief and a concrete way to decide what guests, shoppers or operators should see first. The skill guides responsive layout, typography, image composition and review of the working interface.
 
@@ -6,7 +6,7 @@ Give your coding agent a short brief and a concrete way to decide what guests, s
 
 Both builds started with the same wedding invitation brief for Mira and Dev. The skill-assisted layout places their names in open sky and keeps the temple visible on a phone. The baseline puts the RSVP form directly on the desktop landing screen.
 
-| Baseline | With Vellumora Frontend Design |
+| Baseline | With Vellumora |
 | --- | --- |
 | [![Desktop baseline with an inline RSVP form](docs/images/desktop-baseline.png)](docs/images/desktop-baseline.png) | [![Desktop invitation with the temple framing the names](docs/images/desktop-skill.png)](docs/images/desktop-skill.png) |
 | [![Mobile baseline with names over a temple photograph](docs/images/mobile-baseline.png)](docs/images/mobile-baseline.png) | [![Mobile invitation with names above the temple](docs/images/mobile-skill.png)](docs/images/mobile-skill.png) |
@@ -18,16 +18,16 @@ Open any screenshot at full size. Both versions passed the scripted RSVP checks 
 Run this command from the project where you want to use the skill.
 
 ```sh
-npx skills add rishithraswant-eng/no-ai-slop-frontend-design --skill vellumora-frontend-design
+npx skills add rishithraswant-eng/no-ai-slop-frontend-design --skill vellumora
 ```
 
-Formerly published as `no-ai-slop-frontend-design`. Use the new skill name when invoking it after installation.
+Formerly published as `no-ai-slop-frontend-design` and `vellumora-frontend-design`. Use the new skill name when invoking it after installation.
 
 ## Usage
 
 In Codex, invoke the skill directly with a brief like this one.
 
-> $vellumora-frontend-design Build a mobile rehearsal room booking flow. Make it easy to compare available times and recover if a slot becomes unavailable.
+> $vellumora Build a mobile rehearsal room booking flow. Make it easy to compare available times and recover if a slot becomes unavailable.
 
 Agents that support automatic discovery can also select the skill from its description. Selection depends on the agent and the other skills it has loaded.
 
@@ -41,13 +41,13 @@ The skill asks the agent to inspect rendered layouts, test the main interaction 
 
 ## Package contents
 
-- [Core instructions](skills/vellumora-frontend-design/SKILL.md)
-- [Typography, color and surface choices](skills/vellumora-frontend-design/references/visual-decisions.md)
-- [Product layout examples](skills/vellumora-frontend-design/references/directions.md)
-- [Wedding invitation walkthrough](skills/vellumora-frontend-design/references/invitation.md)
-- [Lighting and materials](skills/vellumora-frontend-design/references/materials.md)
-- [Photography, motion and rendering techniques](skills/vellumora-frontend-design/references/effects.md)
-- [CSS surface examples](skills/vellumora-frontend-design/assets/surfaces.css)
+- [Core instructions](skills/vellumora/SKILL.md)
+- [Typography, color and surface choices](skills/vellumora/references/visual-decisions.md)
+- [Product layout examples](skills/vellumora/references/directions.md)
+- [Wedding invitation walkthrough](skills/vellumora/references/invitation.md)
+- [Lighting and materials](skills/vellumora/references/materials.md)
+- [Photography, motion and rendering techniques](skills/vellumora/references/effects.md)
+- [CSS surface examples](skills/vellumora/assets/surfaces.css)
 
 The package includes Markdown instructions and CSS examples. Projects supply their own fonts, imagery and rendering dependencies.
 
@@ -57,4 +57,4 @@ The [pilot results](benchmark.md) cover one invitation brief. The [evaluation pr
 
 ## License
 
-Personal and commercial use is free. Websites and apps built with the skill require no public credit. If you share a skill based on this one, include the author credit and license described in the [license](skills/vellumora-frontend-design/LICENSE).
+Personal and commercial use is free. Websites and apps built with the skill require no public credit. If you share a skill based on this one, include the author credit and license described in the [license](skills/vellumora/LICENSE).

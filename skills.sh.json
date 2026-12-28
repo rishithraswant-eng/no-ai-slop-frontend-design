@@ -1,5 +1,6 @@
 {
   "redirects": {
-    "no-ai-slop-frontend-design": "vellumora-frontend-design"
+    "no-ai-slop-frontend-design": "vellumora",
+    "vellumora-frontend-design": "vellumora"
   }
 }

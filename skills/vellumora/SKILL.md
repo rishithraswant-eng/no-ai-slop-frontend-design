@@ -1,10 +1,10 @@
 ---
 license: See LICENSE
-name: vellumora-frontend-design
+name: vellumora
 description: Use for requests to build, redesign or critique a website, webpage, landing page, invitation, app, dashboard or mobile UI, even from a one-line brief. Plans responsive UX, soft dimensional surfaces, typography, color, art-directed images, motion and optional 3D. Also use for generic or AI-looking frontend fixes.
 ---
 
-# Vellumora Frontend Design
+# Vellumora
 
 ## First draft from a vague prompt
 
