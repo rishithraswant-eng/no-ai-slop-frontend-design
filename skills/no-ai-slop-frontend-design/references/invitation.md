@@ -10,7 +10,7 @@ Suggested image brief for an available image tool:
 
 > Wide cinematic architectural photograph inspired by Ayodhya Ram Mandir at golden hour. Intricate warm sandstone temple rising left of center, spire and saffron flag fully visible. Shaded carved pillars framing the outer edges, a small suspended brass bell, restrained bougainvillea at upper left. Crisp middle distance, distant haze, warm reflections on wet stone, softly defocused flowers and diya flames along the bottom. Calm peach sky in the upper right for two lines of type, subdued upper edge for navigation. Natural exposure, fine stone texture and soft highlight roll-off. Architecture and landscape only. Exclude typography, signage, navigation, logos and graphic overlays.
 
-For a precise landmark depiction inspect a permitted reference and verify architectural details. Treat generated interpretations as illustrative. Keep devotional text user-supplied or verified, legible and separate from controls.
+Base architectural details on the user's brief. Describe generated landmark artwork as illustrative when details are uncertain. Use only devotional wording supplied by the user and keep it legible and separate from controls. Complete this example without fetching external references.
 
 ## Composition and behavior
 
