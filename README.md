@@ -1,6 +1,8 @@
 # No AI Slop Frontend Design
 
-A frontend design skill for coding agents that turns short briefs into responsive websites and applications. It guides layout, typography, color, imagery, interaction design and review of the running interface.
+Give your coding agent a short brief and a concrete way to decide what guests, shoppers or operators should see first. The skill guides responsive layout, typography, image composition and review of the working interface.
+
+**In the first wedding invitation pilot, the reviewer preferred both skill-assisted designs.** Both Codex versions also completed the tested RSVP flow on desktop and mobile. [See the comparisons and test conditions](benchmark.md)
 
 ## Installation
 
@@ -40,4 +42,8 @@ The package includes Markdown instructions and CSS examples. Projects supply the
 
 ## Evaluation
 
-The [evaluation protocol](evaluation.md) compares baseline performance, explicit invocation and automatic discovery. Comparative results are pending.
+The [pilot results](benchmark.md) cover one invitation brief. The [evaluation protocol](evaluation.md) describes the broader planned comparison.
+
+## License
+
+Personal and commercial use is free. Websites and apps built with the skill require no public credit. If you share a skill based on this one, include the author credit and license described in the [license](skills/no-ai-slop-frontend-design/LICENSE).
