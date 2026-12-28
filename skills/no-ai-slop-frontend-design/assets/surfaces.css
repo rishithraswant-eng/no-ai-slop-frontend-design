@@ -1,0 +1,45 @@
+/* Copy the chosen treatment into component styles. Test contrast on the final crop. */
+.art-frost, .art-liquid, .art-relief, .art-clay {
+  border-radius: var(--art-radius, 1rem);
+  color: var(--art-ink, #23202b);
+  border: 1px solid var(--art-edge, #706a79);
+}
+.art-frost, .art-liquid {
+  background-color: #fff9f2;
+  box-shadow: 0 8px 24px #2417251a, inset 0 1px 0 #ffffffdf;
+}
+.art-liquid {
+  background-image: linear-gradient(155deg, #ffffffbd, transparent 28%, transparent 76%, #ffffff85);
+  box-shadow: inset 1px 2px 2px white, inset -2px -3px 5px #77588922, 0 6px 18px #24172520;
+}
+@supports (backdrop-filter: blur(1px)) {
+  .art-frost, .art-liquid {
+    background-color: var(--art-tint, rgb(255 249 242 / 86%));
+    backdrop-filter: blur(16px);
+  }
+  .art-liquid { backdrop-filter: blur(8px) saturate(1.12); }
+}
+.art-relief {
+  background: var(--art-base, #e8edf3);
+  box-shadow: -4px -4px 9px #ffffffcb, 5px 6px 12px #293b562b;
+}
+.art-clay {
+  background: var(--art-base, #f6c2a7);
+  box-shadow: inset 3px 4px 8px #ffffff85, inset -4px -6px 10px #9d431c30, 0 5px 9px #58271329;
+}
+:is(.art-relief, .art-clay, .art-liquid, .art-frost):is(:active, [aria-pressed="true"]) {
+  box-shadow: inset 2px 3px 6px #21182d40;
+  border-color: currentColor;
+}
+:is(.art-relief, .art-clay, .art-liquid, .art-frost):focus-visible {
+  outline: 3px solid #143678;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white;
+}
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  .art-frost, .art-liquid {
+    backdrop-filter: none;
+    background: Canvas;
+    color: CanvasText;
+  }
+}
