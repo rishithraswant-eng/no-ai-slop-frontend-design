@@ -1,10 +1,10 @@
 ---
 license: See LICENSE
-name: vellumora
+name: no-ai-slop-frontend-design
 description: Frontend design and UI/UX for responsive websites, landing pages, dashboards, and mobile apps. Use when building from a short brief, redesigning a generic AI-generated interface, or reviewing a working frontend. Compare two layouts, choose typography and imagery suited to the product, then test the main interaction on desktop and mobile.
 ---
 
-# Vellumora
+# No AI Slop Frontend Design
 
 ## First draft from a vague prompt
 
