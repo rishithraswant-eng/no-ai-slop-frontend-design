@@ -2,7 +2,16 @@
 
 Give your coding agent a short brief and a concrete way to decide what guests, shoppers or operators should see first. The skill guides responsive layout, typography, image composition and review of the working interface.
 
-**In the first wedding invitation pilot, the reviewer preferred both skill-assisted designs.** Both Codex versions also completed the tested RSVP flow on desktop and mobile. [See the comparisons and test conditions](benchmark.md)
+## Codex comparison
+
+Both builds started with the same wedding invitation brief for Mira and Dev. The skill-assisted layout places their names in open sky and keeps the temple visible on a phone. The baseline puts the RSVP form directly on the desktop landing screen.
+
+| Baseline | With No AI Slop Frontend Design |
+| --- | --- |
+| [![Desktop baseline with an inline RSVP form](docs/images/desktop-baseline.png)](docs/images/desktop-baseline.png) | [![Desktop invitation with the temple framing the names](docs/images/desktop-skill.png)](docs/images/desktop-skill.png) |
+| [![Mobile baseline with names over a temple photograph](docs/images/mobile-baseline.png)](docs/images/mobile-baseline.png) | [![Mobile invitation with names above the temple](docs/images/mobile-skill.png)](docs/images/mobile-skill.png) |
+
+Open any screenshot at full size. Both versions passed the scripted RSVP checks at 1440 × 900 and 390 × 844. [Pilot findings and limitations](benchmark.md)
 
 ## Installation
 
