@@ -1,7 +1,7 @@
 ---
 license: See LICENSE
 name: vellumora
-description: Use for requests to build, redesign or critique a website, webpage, landing page, invitation, app, dashboard or mobile UI, even from a one-line brief. Plans responsive UX, soft dimensional surfaces, typography, color, art-directed images, motion and optional 3D. Also use for generic or AI-looking frontend fixes.
+description: Frontend design and UI/UX for responsive websites, landing pages, dashboards, and mobile apps. Use when building from a short brief, redesigning a generic AI-generated interface, or reviewing a working frontend. Compare two layouts, choose typography and imagery suited to the product, then test the main interaction on desktop and mobile.
 ---
 
 # Vellumora
