@@ -1,5 +1,7 @@
 # Vellumora
 
+[![Repository installs on skills.sh](https://skills.sh/b/rishithraswant-eng/no-ai-slop-frontend-design)](https://skills.sh/rishithraswant-eng/no-ai-slop-frontend-design)
+
 Give your coding agent a short brief and a concrete way to decide what guests, shoppers or operators should see first. The skill guides responsive layout, typography, image composition and review of the working interface.
 
 ## Codex comparison
